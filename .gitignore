@@ -1,0 +1,8 @@
+# Local data and generated splits
+/data/
+/ml-100k.zip
+__pycache__/
+.venv/
+.pytest_cache/
+.DS_Store
+/checkpoints/

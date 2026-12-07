@@ -1,0 +1,419 @@
+{
+  "selection_inputs": [
+    "catalog.json",
+    "train.json",
+    "val.json"
+  ],
+  "criterion": "max validation NDCG@10, narrower beam on a tie",
+  "seed": 42,
+  "transition_window": 64,
+  "recent_items": 3,
+  "train_prefixes": 97171,
+  "queries": 943,
+  "baselines": {
+    "baseline": {
+      "metrics": {
+        "Recall@5": 0.016967126193001062,
+        "NDCG@5": 0.010726930533412454,
+        "Recall@10": 0.033934252386002124,
+        "NDCG@10": 0.016352137009861396
+      },
+      "fit_s": 0.0049784580478444695,
+      "val_s": 0.001150374999269843
+    },
+    "bert4rec": {
+      "metrics": {
+        "Recall@5": 0.05408271474019088,
+        "NDCG@5": 0.03405180325172415,
+        "Recall@10": 0.0975609756097561,
+        "NDCG@10": 0.04805147415709875
+      },
+      "load_s": 0.6756357499398291,
+      "val_s": 0.47684529109392315
+    }
+  },
+  "training": [
+    {
+      "epochs": 3,
+      "fit_s": 18.62271758390125
+    },
+    {
+      "epochs": 6,
+      "fit_s": 29.788744790945202
+    },
+    {
+      "epochs": 12,
+      "fit_s": 50.842417625011876
+    },
+    {
+      "epochs": 24,
+      "fit_s": 92.32608462509234
+    },
+    {
+      "epochs": 48,
+      "fit_s": 172.9710277080303
+    }
+  ],
+  "runs": [
+    {
+      "epochs": 3,
+      "transition_strength": 1,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.1071049840933192,
+        "NDCG@5": 0.07284473768724199,
+        "Recall@10": 0.17391304347826086,
+        "NDCG@10": 0.0941809616463905
+      },
+      "eval_s": 2.6726580830290914
+    },
+    {
+      "epochs": 3,
+      "transition_strength": 2,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.11983032873807,
+        "NDCG@5": 0.07891395704645104,
+        "Recall@10": 0.1728525980911983,
+        "NDCG@10": 0.0958761380356141
+      },
+      "eval_s": 2.139547625090927
+    },
+    {
+      "epochs": 3,
+      "transition_strength": 3,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.1071049840933192,
+        "NDCG@5": 0.07084632357590366,
+        "Recall@10": 0.1664899257688229,
+        "NDCG@10": 0.09022614493572396
+      },
+      "eval_s": 1.827784041990526
+    },
+    {
+      "epochs": 3,
+      "transition_strength": 4,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.0975609756097561,
+        "NDCG@5": 0.06356697480078755,
+        "Recall@10": 0.15800636267232238,
+        "NDCG@10": 0.08284619764845746
+      },
+      "eval_s": 1.9450088329613209
+    },
+    {
+      "epochs": 6,
+      "transition_strength": 1,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.10392364793213149,
+        "NDCG@5": 0.06601966304449262,
+        "Recall@10": 0.176033934252386,
+        "NDCG@10": 0.0891246681538702
+      },
+      "eval_s": 1.7933857499156147
+    },
+    {
+      "epochs": 6,
+      "transition_strength": 2,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.11134676564156946,
+        "NDCG@5": 0.07522068211219754,
+        "Recall@10": 0.1792152704135737,
+        "NDCG@10": 0.09726436044887002
+      },
+      "eval_s": 1.7800791249610484
+    },
+    {
+      "epochs": 6,
+      "transition_strength": 3,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.1071049840933192,
+        "NDCG@5": 0.07315253089765372,
+        "Recall@10": 0.16967126193001061,
+        "NDCG@10": 0.09363929371176778
+      },
+      "eval_s": 1.8440677499165758
+    },
+    {
+      "epochs": 6,
+      "transition_strength": 4,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.10604453870625663,
+        "NDCG@5": 0.07143558111372447,
+        "Recall@10": 0.15800636267232238,
+        "NDCG@10": 0.0881243884804331
+      },
+      "eval_s": 1.802052167011425
+    },
+    {
+      "epochs": 12,
+      "transition_strength": 1,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.09862142099681867,
+        "NDCG@5": 0.062559296676907,
+        "Recall@10": 0.1633085896076352,
+        "NDCG@10": 0.08323306425003134
+      },
+      "eval_s": 1.8001592919463292
+    },
+    {
+      "epochs": 12,
+      "transition_strength": 2,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.10498409331919406,
+        "NDCG@5": 0.07051397957986599,
+        "Recall@10": 0.1792152704135737,
+        "NDCG@10": 0.09458649503500445
+      },
+      "eval_s": 1.8031026249518618
+    },
+    {
+      "epochs": 12,
+      "transition_strength": 3,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.10286320254506894,
+        "NDCG@5": 0.07126720598657527,
+        "Recall@10": 0.17179215270413573,
+        "NDCG@10": 0.09377213438872503
+      },
+      "eval_s": 1.765800292021595
+    },
+    {
+      "epochs": 12,
+      "transition_strength": 4,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.10180275715800637,
+        "NDCG@5": 0.06892082125511255,
+        "Recall@10": 0.16118769883351008,
+        "NDCG@10": 0.08825628901702054
+      },
+      "eval_s": 1.7809029578929767
+    },
+    {
+      "epochs": 24,
+      "transition_strength": 1,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.10286320254506894,
+        "NDCG@5": 0.06458669625167975,
+        "Recall@10": 0.16755037115588547,
+        "NDCG@10": 0.08540608654906834
+      },
+      "eval_s": 1.7046670409617946
+    },
+    {
+      "epochs": 24,
+      "transition_strength": 2,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.10816542948038176,
+        "NDCG@5": 0.07196637803731418,
+        "Recall@10": 0.18345705196182396,
+        "NDCG@10": 0.09635543040678196
+      },
+      "eval_s": 1.6948501670267433
+    },
+    {
+      "epochs": 24,
+      "transition_strength": 3,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.10604453870625663,
+        "NDCG@5": 0.06829253405174895,
+        "Recall@10": 0.17709437963944857,
+        "NDCG@10": 0.0912449996354452
+      },
+      "eval_s": 1.708374375011772
+    },
+    {
+      "epochs": 24,
+      "transition_strength": 4,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.10392364793213149,
+        "NDCG@5": 0.06799541468070547,
+        "Recall@10": 0.1664899257688229,
+        "NDCG@10": 0.08824745582453615
+      },
+      "eval_s": 1.6937798749422655
+    },
+    {
+      "epochs": 48,
+      "transition_strength": 1,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.09968186638388123,
+        "NDCG@5": 0.06592920861575753,
+        "Recall@10": 0.1633085896076352,
+        "NDCG@10": 0.08661504961294926
+      },
+      "eval_s": 1.6853497920092195
+    },
+    {
+      "epochs": 48,
+      "transition_strength": 2,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.10604453870625663,
+        "NDCG@5": 0.0696243718605115,
+        "Recall@10": 0.176033934252386,
+        "NDCG@10": 0.09207581426584335
+      },
+      "eval_s": 1.674101874930784
+    },
+    {
+      "epochs": 48,
+      "transition_strength": 3,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.11134676564156946,
+        "NDCG@5": 0.07236977250105232,
+        "Recall@10": 0.1792152704135737,
+        "NDCG@10": 0.09390010240805884
+      },
+      "eval_s": 1.6692998330108821
+    },
+    {
+      "epochs": 48,
+      "transition_strength": 4,
+      "beam_size": 40,
+      "metrics": {
+        "Recall@5": 0.1071049840933192,
+        "NDCG@5": 0.07045245377546988,
+        "Recall@10": 0.1664899257688229,
+        "NDCG@10": 0.0894650393998786
+      },
+      "eval_s": 1.678399291005917
+    },
+    {
+      "epochs": 6,
+      "transition_strength": 2,
+      "beam_size": 10,
+      "metrics": {
+        "Recall@5": 0.10922587486744433,
+        "NDCG@5": 0.07462512928966854,
+        "Recall@10": 0.1664899257688229,
+        "NDCG@10": 0.09343453423464555
+      },
+      "eval_s": 1.3105498749064282
+    },
+    {
+      "epochs": 6,
+      "transition_strength": 2,
+      "beam_size": 80,
+      "metrics": {
+        "Recall@5": 0.11134676564156946,
+        "NDCG@5": 0.07522068211219754,
+        "Recall@10": 0.1792152704135737,
+        "NDCG@10": 0.09726436044887002
+      },
+      "eval_s": 2.3255642080912367
+    },
+    {
+      "epochs": 6,
+      "transition_strength": 2,
+      "beam_size": 160,
+      "metrics": {
+        "Recall@5": 0.11134676564156946,
+        "NDCG@5": 0.07522068211219754,
+        "Recall@10": 0.1792152704135737,
+        "NDCG@10": 0.09726436044887002
+      },
+      "eval_s": 3.2600391660816967
+    }
+  ],
+  "selected": {
+    "epochs": 6,
+    "transition_strength": 2,
+    "beam_size": 40,
+    "validation_ndcg_at_10": 0.09726436044887002,
+    "weights_sha256": "74d1f07b2d950a77216248e9ccbf471e0dde14ff69fe4fde00a37b3b389ed8f6"
+  },
+  "tokenizer": [
+    {
+      "seed": 42,
+      "epochs": 40,
+      "fit_s": 1.0311985000735149,
+      "items": 1682,
+      "book_sizes": [
+        16,
+        16,
+        16
+      ],
+      "used_per_level": [
+        16,
+        16,
+        16
+      ],
+      "distinct_base_codes": 1121,
+      "items_with_shared_base": 913,
+      "collision_fraction": 0.5428061831153389,
+      "unique_full_codes": 1682,
+      "reconstruction_mse": 0.07108540832996368,
+      "mean_feature_mse": 0.1132892593741417
+    },
+    {
+      "seed": 42,
+      "epochs": 40,
+      "fit_s": 1.0776042500510812,
+      "items": 1682,
+      "book_sizes": [
+        32,
+        32,
+        32
+      ],
+      "used_per_level": [
+        26,
+        32,
+        32
+      ],
+      "distinct_base_codes": 1407,
+      "items_with_shared_base": 478,
+      "collision_fraction": 0.28418549346016647,
+      "unique_full_codes": 1682,
+      "reconstruction_mse": 0.06813342869281769,
+      "mean_feature_mse": 0.1132892593741417
+    }
+  ],
+  "transformer_only": {
+    "epochs": 6,
+    "beam_size": 40,
+    "metrics": {
+      "Recall@5": 0.027571580063626724,
+      "NDCG@5": 0.018073497748026742,
+      "Recall@10": 0.05832449628844114,
+      "NDCG@10": 0.02793136770566999
+    },
+    "eval_s": 1.5580868750112131
+  },
+  "seen_only_diagnostic": {
+    "epochs": 6,
+    "beam_size": 40,
+    "metrics": {
+      "Recall@5": 0.05726405090137858,
+      "NDCG@5": 0.03793608808465166,
+      "Recall@10": 0.09968186638388123,
+      "NDCG@10": 0.05164852009774509
+    },
+    "eval_s": 1.8210596659919247
+  },
+  "validation_beam_audit": {
+    "split": "val",
+    "beam_size": 40,
+    "queries": 943,
+    "exact_hits": 169,
+    "beam_hits": 169,
+    "exact_only": 0,
+    "beam_only": 0
+  }
+}
